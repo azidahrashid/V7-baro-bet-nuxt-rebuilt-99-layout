@@ -14,7 +14,9 @@
     "preview": "nuxt preview",
     "extract": "node scripts/extract-site.mjs https://baro.bet",
     "clean-css": "node scripts/clean-css.mjs .migration/raw/runtime-css.raw.css app/assets/css/extracted.css",
-    "convert": "node scripts/convert-to-nuxt.mjs .migration/raw/runtime-dom.html"
+    "convert": "node scripts/convert-to-nuxt.mjs .migration/raw/runtime-dom.html",
+                "dev:3006": "nuxt dev --port 3006"
+
   },
   "dependencies": {
     "nuxt": "^3.17.0"
