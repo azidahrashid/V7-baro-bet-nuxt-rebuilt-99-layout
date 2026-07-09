@@ -1,0 +1,23 @@
+{
+  "name": "baro-bet-nuxt-recreation",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "packageManager": "npm@10.9.2",
+  "engines": {
+    "node": ">=20.11.0"
+  },
+  "scripts": {
+    "dev": "nuxt dev",
+    "build": "nuxt build",
+    "generate": "nuxt generate",
+    "preview": "nuxt preview",
+    "extract": "node scripts/extract-site.mjs https://baro.bet",
+    "clean-css": "node scripts/clean-css.mjs .migration/raw/runtime-css.raw.css app/assets/css/extracted.css",
+    "convert": "node scripts/convert-to-nuxt.mjs .migration/raw/runtime-dom.html"
+  },
+  "dependencies": {
+    "nuxt": "^3.17.0"
+  },
+  "devDependencies": {}
+}
